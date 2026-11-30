@@ -57,21 +57,6 @@
 
 <br />
 
-### 💻 Featured Projects
-
-#### 🧠 Muse Mental Health Platform
-> A comprehensive, full-stack web-based management system for mental health therapy services. Features separate role-based dashboards for clients (mood tracking, booking), therapists (schedules, notes), and admins (payments).
-> **Tech Stack:** `Next.js` `React` `Node.js` `PostgreSQL` `TailwindCSS`
-
-#### 🍔 FoodFusion 
-> A dynamic food website featuring a custom PHP backend. Focused on secure database integration, seamless user data handling, and dynamic content rendering.
-> **Tech Stack:** `PHP` `MySQL` `JavaScript` `HTML/CSS`
-
-#### ☕ Bean Boutique
-> A highly responsive, multi-page coffee shop website built with a mobile-first approach. Showcases strong UI design principles and frontend routing.
-> **Tech Stack:** `HTML5` `CSS3` `JavaScript` `Bootstrap`
-
-<br />
 
 ### 📈 GitHub Activity
 
